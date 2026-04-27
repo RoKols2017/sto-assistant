@@ -5,3 +5,6 @@ __pycache__/
 *.pyc
 *.pyo
 *.pyd
+.ai-factory/
+.ai-factory.json
+_lesson/

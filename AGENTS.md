@@ -26,22 +26,9 @@ Standalone учебный MVP Telegram-бота для малого автосе
 |- .dockerignore                     # Docker build context exclusions
 |- .env.example                      # Safe example env file without real secrets
 |- README.md                         # Main usage and runtime documentation
-|- _lesson/
-|  |- ai assistent/
-|  |  |- multimodal_assistant/      # Lesson reference used selectively for patterns only
-|  |  |- voice_assistant/           # Course example project kept in the repo
-|  |  |- image_generator/           # Course example project kept in the repo
-|  |  \- product_creator/           # Course example project kept in the repo
 |- docs/
-|  |- homework-source.txt           # Source text for the homework submission
 |  \- homework.md                   # Final homework-oriented project notes
-|- .ai-factory/
-|  |- DESCRIPTION.md                # Project description and scope
-|  |- plans/                        # Branch-scoped implementation plans
-|  \- ARCHITECTURE.md               # High-level architecture notes
-|- .ai-factory.json                 # Installed AI Factory skills metadata
 |- .opencode/                       # Local skill packages and tool dependencies
-\- Для сдачи ДЗ.txt                 # Submission notes for the assignment
 ```
 
 ## Key Entry Points
@@ -63,14 +50,9 @@ Standalone учебный MVP Telegram-бота для малого автосе
 | Document | Path | Description |
 |----------|------|-------------|
 | Main README | `README.md` | Setup, local/Docker run instructions, supported flows and constraints |
-| Homework source | `docs/homework-source.txt` | Supporting text for the homework submission |
 | Homework notes | `docs/homework.md` | Final project notes and verification scenarios for the homework |
-| Submission notes | `Для сдачи ДЗ.txt` | Assignment delivery notes |
 
 ## AI Context Files
 | File | Purpose |
 |------|---------|
 | `AGENTS.md` | This file - project structure map |
-| `.ai-factory/DESCRIPTION.md` | Project specification and tech stack |
-| `.ai-factory/ARCHITECTURE.md` | Architecture decisions and guidelines |
-| `.ai-factory.json` | Installed AI Factory skills and MCP enablement state |
