@@ -1,0 +1,12 @@
+name: sto-as
+
+services:
+  bot:
+    container_name: sto-as-bot
+    image: sto-as-bot
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+    restart: unless-stopped

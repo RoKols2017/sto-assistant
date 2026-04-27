@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.git/
+.gitignore
+.opencode/
+.ai-factory/
+_lesson/
+ai_assistent.zip
+*.pyc
